@@ -1,0 +1,674 @@
+{
+  "benchmark_name": "BW-REALESTATE-PRISM",
+  "authors": "Deen Aslam, Theo Coleman (BespokeWorks AI Ltd)",
+  "license": "CC-BY-4.0",
+  "data_files_hashed": 26,
+  "reit_vehicles": [
+    "VGSIX",
+    "FRESX",
+    "TRREX",
+    "CSRSX",
+    "DFREX",
+    "LAND_UK",
+    "BLND_UK"
+  ],
+  "prop_countries": [
+    "UK",
+    "US",
+    "DE",
+    "FR",
+    "JP",
+    "CA",
+    "AU"
+  ],
+  "monthly_sample": "1998-01..2025-12",
+  "monthly_oos": "2004-01..2025-12",
+  "n_m_oos": 264,
+  "quarterly_sample": "1971Q1..2025Q4",
+  "quarterly_oos": "1995Q1..2025Q4",
+  "n_q_oos": 124,
+  "reit_diagnostics": {
+    "VGSIX": {
+      "ticker": "VGSIX",
+      "oos_ann_ret_pct": 7.6,
+      "oos_ann_vol_pct": 21.55,
+      "oos_sharpe": 0.353,
+      "oos_lag1_ac": -0.0005
+    },
+    "FRESX": {
+      "ticker": "FRESX",
+      "oos_ann_ret_pct": 7.69,
+      "oos_ann_vol_pct": 21.82,
+      "oos_sharpe": 0.352,
+      "oos_lag1_ac": 0.0244
+    },
+    "TRREX": {
+      "ticker": "TRREX",
+      "oos_ann_ret_pct": 7.18,
+      "oos_ann_vol_pct": 21.96,
+      "oos_sharpe": 0.327,
+      "oos_lag1_ac": 0.024
+    },
+    "CSRSX": {
+      "ticker": "CSRSX",
+      "oos_ann_ret_pct": 8.56,
+      "oos_ann_vol_pct": 21.01,
+      "oos_sharpe": 0.408,
+      "oos_lag1_ac": 0.0154
+    },
+    "DFREX": {
+      "ticker": "DFREX",
+      "oos_ann_ret_pct": 7.74,
+      "oos_ann_vol_pct": 21.42,
+      "oos_sharpe": 0.361,
+      "oos_lag1_ac": 0.0052
+    },
+    "LAND_UK": {
+      "ticker": "LAND.L",
+      "oos_ann_ret_pct": -0.78,
+      "oos_ann_vol_pct": 25.58,
+      "oos_sharpe": -0.03,
+      "oos_lag1_ac": -0.0358
+    },
+    "BLND_UK": {
+      "ticker": "BLND.L",
+      "oos_ann_ret_pct": 0.3,
+      "oos_ann_vol_pct": 25.79,
+      "oos_sharpe": 0.011,
+      "oos_lag1_ac": -0.0598
+    }
+  },
+  "task_a_reit_results": {
+    "BuyHold_REIT": {
+      "gross_sharpe": 0.3528540016944193,
+      "net_sharpe_10bp": 0.35265472301406237,
+      "net_sharpe_25bp": 0.35235513393984297,
+      "sortino_10bp": 0.4951808644958024,
+      "ann_ret_10bp_pct": 7.597944034865344,
+      "ann_vol_10bp_pct": 21.544994406788,
+      "cer_10bp_pct": 0.6351422750374501,
+      "max_dd_10bp_pct": -72.62499399801736,
+      "calmar_10bp": 0.10461885938431563,
+      "final_wealth_10bp": 3.1300661741733746,
+      "ann_turnover_pct": 4.545454545454546,
+      "mean_gross_lev": 1.0,
+      "max_gross_lev": 1.0,
+      "jk_z_vs_prism": 0.36792108459412287,
+      "jk_p_vs_prism": 0.7129320780579855,
+      "crises": {
+        "housing_gfc_2008": {
+          "cum_ret_pct": -72.62,
+          "max_dd_pct": -72.62
+        },
+        "covid_2020": {
+          "cum_ret_pct": -26.79,
+          "max_dd_pct": -26.79
+        },
+        "cre_rate_shock_2022_24": {
+          "cum_ret_pct": -29.81,
+          "max_dd_pct": -29.81
+        }
+      }
+    },
+    "EqualWeight_REIT": {
+      "gross_sharpe": 0.2665712716397695,
+      "net_sharpe_10bp": 0.2651925118691464,
+      "net_sharpe_25bp": 0.26312373966153085,
+      "sortino_10bp": 0.3723590063541093,
+      "ann_ret_10bp_pct": 5.441020130314529,
+      "ann_vol_10bp_pct": 20.517246478661075,
+      "cer_10bp_pct": -0.8733409156774254,
+      "max_dd_10bp_pct": -73.87302182725394,
+      "calmar_10bp": 0.07365368297831261,
+      "final_wealth_10bp": 2.057606153697661,
+      "ann_turnover_pct": 28.38299362175886,
+      "mean_gross_lev": 0.9999999999999998,
+      "max_gross_lev": 0.9999999999999998,
+      "jk_z_vs_prism": 0.994465385851053,
+      "jk_p_vs_prism": 0.31999634905218954,
+      "crises": {
+        "housing_gfc_2008": {
+          "cum_ret_pct": -73.78,
+          "max_dd_pct": -73.78
+        },
+        "covid_2020": {
+          "cum_ret_pct": -30.64,
+          "max_dd_pct": -30.64
+        },
+        "cre_rate_shock_2022_24": {
+          "cum_ret_pct": -30.62,
+          "max_dd_pct": -30.62
+        }
+      }
+    },
+    "REIT_Momentum_12m": {
+      "gross_sharpe": 0.28620866982865895,
+      "net_sharpe_10bp": 0.2703592426200835,
+      "net_sharpe_25bp": 0.24657189302198407,
+      "sortino_10bp": 0.40134606060926176,
+      "ann_ret_10bp_pct": 5.184533314854043,
+      "ann_vol_10bp_pct": 19.176460418405213,
+      "cer_10bp_pct": -0.33151619782588526,
+      "max_dd_10bp_pct": -51.89273204258782,
+      "calmar_10bp": 0.09990865986009663,
+      "final_wealth_10bp": 2.08041639194421,
+      "ann_turnover_pct": 302.65506673836677,
+      "mean_gross_lev": 1.0,
+      "max_gross_lev": 1.0000000000000002,
+      "jk_z_vs_prism": 0.5395447707581562,
+      "jk_p_vs_prism": 0.589511013485716,
+      "crises": {
+        "housing_gfc_2008": {
+          "cum_ret_pct": 80.57,
+          "max_dd_pct": -26.05
+        },
+        "covid_2020": {
+          "cum_ret_pct": -3.19,
+          "max_dd_pct": -7.31
+        },
+        "cre_rate_shock_2022_24": {
+          "cum_ret_pct": -9.68,
+          "max_dd_pct": -24.22
+        }
+      }
+    },
+    "REIT_Value_RateSpread": {
+      "gross_sharpe": 0.271102281136484,
+      "net_sharpe_10bp": 0.26462490811806527,
+      "net_sharpe_25bp": 0.25490731860897736,
+      "sortino_10bp": 0.36359630423867967,
+      "ann_ret_10bp_pct": 4.6261565706422285,
+      "ann_vol_10bp_pct": 17.481939260903655,
+      "cer_10bp_pct": 0.04188356581335765,
+      "max_dd_10bp_pct": -68.43871747936075,
+      "calmar_10bp": 0.06759560583579538,
+      "final_wealth_10bp": 1.9561538859929646,
+      "ann_turnover_pct": 113.30418958682196,
+      "mean_gross_lev": 0.8713733112415313,
+      "max_gross_lev": 1.0000000000000002,
+      "jk_z_vs_prism": 1.067210654314099,
+      "jk_p_vs_prism": 0.2858767225067993,
+      "crises": {
+        "housing_gfc_2008": {
+          "cum_ret_pct": -68.29,
+          "max_dd_pct": -68.29
+        },
+        "covid_2020": {
+          "cum_ret_pct": -29.76,
+          "max_dd_pct": -29.76
+        },
+        "cre_rate_shock_2022_24": {
+          "cum_ret_pct": -13.66,
+          "max_dd_pct": -13.66
+        }
+      }
+    },
+    "Ridge_REIT": {
+      "gross_sharpe": 0.18335881917387267,
+      "net_sharpe_10bp": 0.16003868684081854,
+      "net_sharpe_25bp": 0.12505548978380537,
+      "sortino_10bp": 0.22665252348041035,
+      "ann_ret_10bp_pct": 3.2645340441034105,
+      "ann_vol_10bp_pct": 20.39840558895899,
+      "cer_10bp_pct": -2.9768902144716907,
+      "max_dd_10bp_pct": -59.050631530831076,
+      "calmar_10bp": 0.05528364319692257,
+      "final_wealth_10bp": 1.2882700712736244,
+      "ann_turnover_pct": 474.967255351492,
+      "mean_gross_lev": 1.0,
+      "max_gross_lev": 1.0000000000000004,
+      "jk_z_vs_prism": 1.066794029537112,
+      "jk_p_vs_prism": 0.28606485522297187,
+      "crises": {
+        "housing_gfc_2008": {
+          "cum_ret_pct": 35.73,
+          "max_dd_pct": -36.62
+        },
+        "covid_2020": {
+          "cum_ret_pct": -29.57,
+          "max_dd_pct": -29.57
+        },
+        "cre_rate_shock_2022_24": {
+          "cum_ret_pct": -18.21,
+          "max_dd_pct": -33.14
+        }
+      }
+    },
+    "LightGBM_REIT": {
+      "gross_sharpe": 0.2478836067782373,
+      "net_sharpe_10bp": 0.20585963476434055,
+      "net_sharpe_25bp": 0.14280063840613805,
+      "sortino_10bp": 0.29959991129719177,
+      "ann_ret_10bp_pct": 4.073154921965981,
+      "ann_vol_10bp_pct": 19.78607863862557,
+      "cer_10bp_pct": -1.7991786964421441,
+      "max_dd_10bp_pct": -63.580170998986816,
+      "calmar_10bp": 0.0640632898271206,
+      "final_wealth_10bp": 1.5827624411125012,
+      "ann_turnover_pct": 830.9186377344453,
+      "mean_gross_lev": 1.0,
+      "max_gross_lev": 1.0000000000000002,
+      "jk_z_vs_prism": 0.8785808808411131,
+      "jk_p_vs_prism": 0.3796285660322982,
+      "crises": {
+        "housing_gfc_2008": {
+          "cum_ret_pct": 64.22,
+          "max_dd_pct": -34.07
+        },
+        "covid_2020": {
+          "cum_ret_pct": -29.68,
+          "max_dd_pct": -29.68
+        },
+        "cre_rate_shock_2022_24": {
+          "cum_ret_pct": -14.22,
+          "max_dd_pct": -26.42
+        }
+      }
+    },
+    "CatBoost_REIT": {
+      "gross_sharpe": 0.20960238373005877,
+      "net_sharpe_10bp": 0.18271680035634416,
+      "net_sharpe_25bp": 0.14240259148129292,
+      "sortino_10bp": 0.253532775145263,
+      "ann_ret_10bp_pct": 3.6763079917849066,
+      "ann_vol_10bp_pct": 20.12025158395491,
+      "cer_10bp_pct": -2.3960598652396947,
+      "max_dd_10bp_pct": -53.387304464346194,
+      "calmar_10bp": 0.06886109026613371,
+      "final_wealth_10bp": 1.4204434518957922,
+      "ann_turnover_pct": 539.3147653193777,
+      "mean_gross_lev": 1.0,
+      "max_gross_lev": 1.0000000000000002,
+      "jk_z_vs_prism": 1.040325485680276,
+      "jk_p_vs_prism": 0.29818870755866533,
+      "crises": {
+        "housing_gfc_2008": {
+          "cum_ret_pct": 14.1,
+          "max_dd_pct": -32.98
+        },
+        "covid_2020": {
+          "cum_ret_pct": -30.01,
+          "max_dd_pct": -30.01
+        },
+        "cre_rate_shock_2022_24": {
+          "cum_ret_pct": -29.6,
+          "max_dd_pct": -31.92
+        }
+      }
+    },
+    "BW_REALESTATE_PRISM": {
+      "gross_sharpe": 0.4231500523548848,
+      "net_sharpe_10bp": 0.4061381359249231,
+      "net_sharpe_25bp": 0.38060233222466083,
+      "sortino_10bp": 0.5870679178385229,
+      "ann_ret_10bp_pct": 4.238099887691759,
+      "ann_vol_10bp_pct": 10.435119268078767,
+      "cer_10bp_pct": 2.6047241756063273,
+      "max_dd_10bp_pct": -27.440392296149028,
+      "calmar_10bp": 0.15444749630224971,
+      "final_wealth_10bp": 2.2490179642102186,
+      "ann_turnover_pct": 178.25309770588362,
+      "mean_gross_lev": 0.6795908343965394,
+      "max_gross_lev": 1.0,
+      "jk_z_vs_prism": 0.0,
+      "jk_p_vs_prism": 1.0,
+      "crises": {
+        "housing_gfc_2008": {
+          "cum_ret_pct": -27.44,
+          "max_dd_pct": -27.44
+        },
+        "covid_2020": {
+          "cum_ret_pct": -20.22,
+          "max_dd_pct": -20.22
+        },
+        "cre_rate_shock_2022_24": {
+          "cum_ret_pct": -16.73,
+          "max_dd_pct": -16.73
+        }
+      }
+    }
+  },
+  "task_b_property_pooled": {
+    "Random_Walk_Prop": {
+      "mean_2h_rmse_pp": 4.842662455780269,
+      "mean_2h_rel_rw": 1.0,
+      "mean_2h_uk_rmse_pp": 6.095472658467461
+    },
+    "AR_4_Direct": {
+      "mean_2h_rmse_pp": 4.002142300281976,
+      "mean_2h_rel_rw": 0.8185523193488934,
+      "mean_2h_uk_rmse_pp": 5.2407533372638895
+    },
+    "Global_Property_Ridge": {
+      "mean_2h_rmse_pp": 4.096051692452974,
+      "mean_2h_rel_rw": 0.8364559339016353,
+      "mean_2h_uk_rmse_pp": 5.030355867584682
+    },
+    "LightGBM_Prop": {
+      "mean_2h_rmse_pp": 3.952464937926731,
+      "mean_2h_rel_rw": 0.813358303758444,
+      "mean_2h_uk_rmse_pp": 5.072526632480839
+    },
+    "CatBoost_Prop": {
+      "mean_2h_rmse_pp": 3.8973940647660825,
+      "mean_2h_rel_rw": 0.8043025326801634,
+      "mean_2h_uk_rmse_pp": 4.9681896906954695
+    },
+    "BW_REALESTATE_PRISM": {
+      "mean_2h_rmse_pp": 3.8096498332485966,
+      "mean_2h_rel_rw": 0.7830074441008343,
+      "mean_2h_uk_rmse_pp": 5.035292555213852
+    }
+  },
+  "task_b_property_forecasts": {
+    "h1q": {
+      "Random_Walk_Prop": {
+        "mean_rmse_pp": 3.5010804899819474,
+        "rel_rw": 1.0,
+        "mae_pp": 2.499621959587659,
+        "uk_rmse_pp": 4.511075409411599,
+        "uk_rel_rw": 1.0,
+        "dm_stat_vs_rw": 0.0,
+        "dm_p_vs_rw": 1.0,
+        "per_country_rmse_pp": {
+          "UK": 4.5111,
+          "US": 2.9067,
+          "DE": 2.5379,
+          "FR": 2.1298,
+          "JP": 1.543,
+          "CA": 5.1451,
+          "AU": 5.7341
+        }
+      },
+      "AR_4_Direct": {
+        "mean_rmse_pp": 2.76620735713352,
+        "rel_rw": 0.7901010459624661,
+        "mae_pp": 2.048982951391333,
+        "uk_rmse_pp": 3.653844604933637,
+        "uk_rel_rw": 0.8099719630734848,
+        "dm_stat_vs_rw": 4.040789423339842,
+        "dm_p_vs_rw": 5.327157626000556e-05,
+        "per_country_rmse_pp": {
+          "UK": 3.6538,
+          "US": 2.2154,
+          "DE": 2.0404,
+          "FR": 2.0928,
+          "JP": 1.8528,
+          "CA": 4.1561,
+          "AU": 3.3522
+        }
+      },
+      "Global_Property_Ridge": {
+        "mean_rmse_pp": 2.8100782814853527,
+        "rel_rw": 0.8026317274127686,
+        "mae_pp": 2.117399074137616,
+        "uk_rmse_pp": 3.5015207599703344,
+        "uk_rel_rw": 0.7762053262654403,
+        "dm_stat_vs_rw": 3.953229373748748,
+        "dm_p_vs_rw": 7.71034597653042e-05,
+        "per_country_rmse_pp": {
+          "UK": 3.5015,
+          "US": 2.2208,
+          "DE": 1.9802,
+          "FR": 2.0662,
+          "JP": 2.0223,
+          "CA": 3.9254,
+          "AU": 3.9542
+        }
+      },
+      "LightGBM_Prop": {
+        "mean_rmse_pp": 2.8120234327995353,
+        "rel_rw": 0.8031873134153608,
+        "mae_pp": 2.096054747160735,
+        "uk_rmse_pp": 3.6179911124177098,
+        "uk_rel_rw": 0.8020240816345878,
+        "dm_stat_vs_rw": 3.683718319027425,
+        "dm_p_vs_rw": 0.00022985623872928684,
+        "per_country_rmse_pp": {
+          "UK": 3.618,
+          "US": 2.515,
+          "DE": 1.8991,
+          "FR": 2.0482,
+          "JP": 1.7035,
+          "CA": 3.7261,
+          "AU": 4.1744
+        }
+      },
+      "CatBoost_Prop": {
+        "mean_rmse_pp": 2.809590627728032,
+        "rel_rw": 0.8024924407671984,
+        "mae_pp": 2.0716455185568905,
+        "uk_rmse_pp": 3.5818155689503945,
+        "uk_rel_rw": 0.7940048090257015,
+        "dm_stat_vs_rw": 3.803839684169506,
+        "dm_p_vs_rw": 0.00014247040211379236,
+        "per_country_rmse_pp": {
+          "UK": 3.5818,
+          "US": 2.7166,
+          "DE": 1.9707,
+          "FR": 1.9077,
+          "JP": 1.6061,
+          "CA": 3.7215,
+          "AU": 4.1627
+        }
+      },
+      "BW_REALESTATE_PRISM": {
+        "mean_rmse_pp": 2.6948963372787227,
+        "rel_rw": 0.76973275678464,
+        "mae_pp": 2.005043947204529,
+        "uk_rmse_pp": 3.578579159154643,
+        "uk_rel_rw": 0.7932873726048872,
+        "dm_stat_vs_rw": 4.352920263152786,
+        "dm_p_vs_rw": 1.3433601967260955e-05,
+        "per_country_rmse_pp": {
+          "UK": 3.5786,
+          "US": 2.2084,
+          "DE": 1.8632,
+          "FR": 1.8995,
+          "JP": 1.6374,
+          "CA": 3.9662,
+          "AU": 3.711
+        }
+      }
+    },
+    "h4q": {
+      "Random_Walk_Prop": {
+        "mean_rmse_pp": 6.184244421578592,
+        "rel_rw": 1.0,
+        "mae_pp": 4.452138942891827,
+        "uk_rmse_pp": 7.679869907523322,
+        "uk_rel_rw": 1.0,
+        "dm_stat_vs_rw": 0.0,
+        "dm_p_vs_rw": 1.0,
+        "per_country_rmse_pp": {
+          "UK": 7.6799,
+          "US": 6.016,
+          "DE": 4.9009,
+          "FR": 4.3632,
+          "JP": 2.7576,
+          "CA": 7.8226,
+          "AU": 9.7496
+        }
+      },
+      "AR_4_Direct": {
+        "mean_rmse_pp": 5.238077243430433,
+        "rel_rw": 0.8470035927353207,
+        "mae_pp": 3.965905538464115,
+        "uk_rmse_pp": 6.827662069594141,
+        "uk_rel_rw": 0.8890335580952556,
+        "dm_stat_vs_rw": 2.294500323620707,
+        "dm_p_vs_rw": 0.02176177649545008,
+        "per_country_rmse_pp": {
+          "UK": 6.8277,
+          "US": 5.2394,
+          "DE": 4.1866,
+          "FR": 4.0737,
+          "JP": 3.0473,
+          "CA": 6.3719,
+          "AU": 6.92
+        }
+      },
+      "Global_Property_Ridge": {
+        "mean_rmse_pp": 5.382025103420596,
+        "rel_rw": 0.870280140390502,
+        "mae_pp": 4.143759849459359,
+        "uk_rmse_pp": 6.559190975199029,
+        "uk_rel_rw": 0.8540757921919409,
+        "dm_stat_vs_rw": 2.4578930790589264,
+        "dm_p_vs_rw": 0.013975477546800397,
+        "per_country_rmse_pp": {
+          "UK": 6.5592,
+          "US": 5.2132,
+          "DE": 4.4532,
+          "FR": 3.5304,
+          "JP": 3.9194,
+          "CA": 6.3399,
+          "AU": 7.6589
+        }
+      },
+      "LightGBM_Prop": {
+        "mean_rmse_pp": 5.092906443053926,
+        "rel_rw": 0.8235292941015273,
+        "mae_pp": 3.870971467595968,
+        "uk_rmse_pp": 6.527062152543969,
+        "uk_rel_rw": 0.849892280877044,
+        "dm_stat_vs_rw": 2.6581214296877467,
+        "dm_p_vs_rw": 0.007857757537373722,
+        "per_country_rmse_pp": {
+          "UK": 6.5271,
+          "US": 5.282,
+          "DE": 3.9673,
+          "FR": 3.3343,
+          "JP": 3.2905,
+          "CA": 5.8421,
+          "AU": 7.407
+        }
+      },
+      "CatBoost_Prop": {
+        "mean_rmse_pp": 4.985197501804133,
+        "rel_rw": 0.8061126245931285,
+        "mae_pp": 3.805171569719686,
+        "uk_rmse_pp": 6.354563812440545,
+        "uk_rel_rw": 0.8274311790380087,
+        "dm_stat_vs_rw": 2.899421352306505,
+        "dm_p_vs_rw": 0.0037385212219329667,
+        "per_country_rmse_pp": {
+          "UK": 6.3546,
+          "US": 5.096,
+          "DE": 3.9743,
+          "FR": 3.3262,
+          "JP": 3.2535,
+          "CA": 5.7477,
+          "AU": 7.1441
+        }
+      },
+      "BW_REALESTATE_PRISM": {
+        "mean_rmse_pp": 4.92440332921847,
+        "rel_rw": 0.7962821314170285,
+        "mae_pp": 3.67319498834002,
+        "uk_rmse_pp": 6.492005951273061,
+        "uk_rel_rw": 0.8453275940147618,
+        "dm_stat_vs_rw": 3.0746441402057236,
+        "dm_p_vs_rw": 0.002107538543961951,
+        "per_country_rmse_pp": {
+          "UK": 6.492,
+          "US": 5.0387,
+          "DE": 3.8467,
+          "FR": 3.4987,
+          "JP": 2.4098,
+          "CA": 6.0131,
+          "AU": 7.1719
+        }
+      }
+    }
+  },
+  "task_b_ltv_corridors": {
+    "h1q": {
+      "aci_90": {
+        "nominal_pct": 90.0,
+        "coverage_pct": 89.28571428571429,
+        "uk_coverage_pct": 90.32258064516128,
+        "coverage_err_pp": 0.7142857142857082,
+        "winkler_pp": 13.216119895483317,
+        "uk_winkler_pp": 17.5306522384878,
+        "mean_width_pp": 10.107474908439311
+      },
+      "gauss_90": {
+        "nominal_pct": 90.0,
+        "coverage_pct": 90.55299539170507,
+        "uk_coverage_pct": 93.54838709677419,
+        "coverage_err_pp": 0.5529953917050676,
+        "winkler_pp": 17.08389481270835,
+        "uk_winkler_pp": 21.59861497208219,
+        "mean_width_pp": 12.430515501908491
+      },
+      "aci_95": {
+        "nominal_pct": 95.0,
+        "coverage_pct": 94.00921658986175,
+        "uk_coverage_pct": 95.16129032258065,
+        "coverage_err_pp": 0.9907834101382491,
+        "winkler_pp": 15.94629828445992,
+        "uk_winkler_pp": 20.654665607040606,
+        "mean_width_pp": 12.21209868368572
+      },
+      "gauss_95": {
+        "nominal_pct": 95.0,
+        "coverage_pct": 93.54838709677419,
+        "uk_coverage_pct": 95.96774193548387,
+        "coverage_err_pp": 1.4516129032258078,
+        "winkler_pp": 20.769514958178064,
+        "uk_winkler_pp": 24.812689899302292,
+        "mean_width_pp": 14.811872797558218
+      }
+    },
+    "h4q": {
+      "aci_90": {
+        "nominal_pct": 90.0,
+        "coverage_pct": 86.9815668202765,
+        "uk_coverage_pct": 87.90322580645162,
+        "coverage_err_pp": 3.018433179723502,
+        "winkler_pp": 28.9226174607136,
+        "uk_winkler_pp": 38.9197544189347,
+        "mean_width_pp": 22.75669615778325
+      },
+      "gauss_90": {
+        "nominal_pct": 90.0,
+        "coverage_pct": 89.63133640552995,
+        "uk_coverage_pct": 93.54838709677419,
+        "coverage_err_pp": 0.3686635944700498,
+        "winkler_pp": 30.646648877612552,
+        "uk_winkler_pp": 39.08963773091477,
+        "mean_width_pp": 21.93554350764521
+      },
+      "aci_95": {
+        "nominal_pct": 95.0,
+        "coverage_pct": 92.2811059907834,
+        "uk_coverage_pct": 93.54838709677419,
+        "coverage_err_pp": 2.718894009216598,
+        "winkler_pp": 34.45051713136495,
+        "uk_winkler_pp": 48.39365324310649,
+        "mean_width_pp": 28.527324553077705
+      },
+      "gauss_95": {
+        "nominal_pct": 95.0,
+        "coverage_pct": 93.66359447004609,
+        "uk_coverage_pct": 96.7741935483871,
+        "coverage_err_pp": 1.3364055299539075,
+        "winkler_pp": 37.93633263429244,
+        "uk_winkler_pp": 44.75489784337466,
+        "mean_width_pp": 26.137812235595618
+      }
+    }
+  },
+  "op16_hostile_audit_2015": {
+    "m_cutoff": "2015-01",
+    "q_cutoff": "2015Q1",
+    "n_pre_m_oos": 132,
+    "n_pre_q_oos": 80,
+    "max_task_a_drift": 0.0,
+    "max_task_b_drift": 0.0,
+    "max_total_drift": 0.0,
+    "pass": true
+  },
+  "runtime_sec": 1131.61
+}
